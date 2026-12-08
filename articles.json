@@ -3009,6 +3009,20 @@
     "feature": "건물185/1487m², 4/B1층",
     "url": "https://new.land.naver.com/offices?ms=2AJstO,3zmYek,16&a=SG:GM:DDDGG&e=RETAIL&articleNo=2666597058"
   },
+  "2666599317": {
+    "atclNo": "2666599317",
+    "is_new": true,
+    "detected_at": "2026-12-08 10:02",
+    "cfmYmd": "26.12.08",
+    "region": "용산구",
+    "rletTpNm": "소유자",
+    "address": "서울시 용산구 이태원동 (소유자빌딩)",
+    "price": "매매25억",
+    "area": "건물96/190m², 3/-층\n\n경리단길,스튜디오,사옥,수익형,리뉴얼,신축대지.",
+    "floor": "-",
+    "feature": "건물96/190m², 3/-층\n\n경리단길,스튜디오,사옥,수익형,리뉴얼,신축대지.",
+    "url": "https://new.land.naver.com/offices?ms=2AKHK8,3zim4o,16&a=SG:GM:DDDGG&e=RETAIL&articleNo=2666599317"
+  },
   "2666613018": {
     "atclNo": "2666613018",
     "is_new": true,
@@ -3079,6 +3093,20 @@
     "feature": "건물324/299m², 2/B1층\n\n하얏트호텔 인근 소월로 대로변 가시성, 접근성 좋은 근생건물 매매",
     "url": "https://new.land.naver.com/offices?ms=2AKHK8,3zim4o,16&a=SG:GM:DDDGG&e=RETAIL&articleNo=2666625511"
   },
+  "2666627091": {
+    "atclNo": "2666627091",
+    "is_new": true,
+    "detected_at": "2026-12-08 10:02",
+    "cfmYmd": "26.12.08",
+    "region": "마포구",
+    "rletTpNm": "소유자",
+    "address": "서울시 마포구 동교동 (소유자상가건물)",
+    "price": "매매27억",
+    "area": "건물112/201m², 2/B1층\n\nl태양썬 리모델링 추천, 숲길인근코너 노출 좋은 자리",
+    "floor": "-",
+    "feature": "건물112/201m², 2/B1층\n\nl태양썬 리모델링 추천, 숲길인근코너 노출 좋은 자리",
+    "url": "https://new.land.naver.com/offices?ms=2ALDuM,3zfnT2,16&a=SG:GM:DDDGG&e=RETAIL&articleNo=2666627091"
+  },
   "2666627261": {
     "atclNo": "2666627261",
     "is_new": true,
@@ -3092,6 +3120,48 @@
     "floor": "-",
     "feature": "건물294/851m², 6/-층\n\nl태양썬l 홍대역 도보3분, 연면적 좋고 사옥추천 빌딩",
     "url": "https://new.land.naver.com/offices?ms=2ALDuM,3zfnT2,16&a=SG:GM:DDDGG&e=RETAIL&articleNo=2666627261"
+  },
+  "2666629982": {
+    "atclNo": "2666629982",
+    "is_new": true,
+    "detected_at": "2026-12-08 10:02",
+    "cfmYmd": "26.12.08",
+    "region": "마포구",
+    "rletTpNm": "매매",
+    "address": "서울시 마포구 동교동 (빌딩)",
+    "price": "매매85억",
+    "area": "건물209/489m², 4/B1층\n\nl태양썬l 도보3분 홍대입구역 유동 많은 라인 위치",
+    "floor": "-",
+    "feature": "건물209/489m², 4/B1층\n\nl태양썬l 도보3분 홍대입구역 유동 많은 라인 위치",
+    "url": "https://new.land.naver.com/offices?ms=2ALDuM,3zfnT2,16&a=SG:GM:DDDGG&e=RETAIL&articleNo=2666629982"
+  },
+  "2666630442": {
+    "atclNo": "2666630442",
+    "is_new": true,
+    "detected_at": "2026-12-08 10:02",
+    "cfmYmd": "26.12.08",
+    "region": "마포구",
+    "rletTpNm": "매매",
+    "address": "서울시 마포구 동교동 (상가건물)",
+    "price": "매매40억",
+    "area": "건물119/298m², 4/B1층\n\nI태양썬I 연남동 메인라인에 위치한 노출 좋은 건물",
+    "floor": "-",
+    "feature": "건물119/298m², 4/B1층\n\nI태양썬I 연남동 메인라인에 위치한 노출 좋은 건물",
+    "url": "https://new.land.naver.com/offices?ms=2ALDuM,3zfnT2,16&a=SG:GM:DDDGG&e=RETAIL&articleNo=2666630442"
+  },
+  "2666634757": {
+    "atclNo": "2666634757",
+    "is_new": true,
+    "detected_at": "2026-12-08 10:02",
+    "cfmYmd": "26.12.08",
+    "region": "강남구",
+    "rletTpNm": "집주인",
+    "address": "서울시 강남구 역삼동 (집주인단독)",
+    "price": "매매50억",
+    "area": "단독/다가구195/427m², 3/B1층, 남향\n\n귀한 단독주택.강남역 10분 거리.입주 가능",
+    "floor": "-",
+    "feature": "단독/다가구195/427m², 3/B1층, 남향\n\n귀한 단독주택.강남역 10분 거리.입주 가능",
+    "url": "https://new.land.naver.com/offices?ms=2AJjTy,3zkfoA,16&a=SG:GM:DDDGG&e=RETAIL&articleNo=2666634757"
   },
   "NL_2139741043": {
     "atclNo": "NL_2139741043",
