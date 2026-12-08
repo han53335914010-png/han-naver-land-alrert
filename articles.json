@@ -3289,6 +3289,34 @@
     "feature": "상가257/149m², 3/12층, 동향",
     "url": "https://new.land.naver.com/offices?ms=2AIUVa,3ziU9i,16&a=SG:GM:DDDGG&e=RETAIL&articleNo=2666650589"
   },
+  "2666650989": {
+    "atclNo": "2666650989",
+    "is_new": true,
+    "detected_at": "2026-12-08 10:42",
+    "cfmYmd": "26.12.08",
+    "region": "서초구",
+    "rletTpNm": "매매",
+    "address": "서울시 서초구 서초동 (일반상가)",
+    "price": "매매15억",
+    "area": "상가145/55m², 6/14층, 남향\n\n강남역 초역세권 구분상가 매매",
+    "floor": "-",
+    "feature": "상가145/55m², 6/14층, 남향\n\n강남역 초역세권 구분상가 매매",
+    "url": "https://new.land.naver.com/offices?ms=2AIUVa,3ziU9i,16&a=SG:GM:DDDGG&e=RETAIL&articleNo=2666650989"
+  },
+  "2666651271": {
+    "atclNo": "2666651271",
+    "is_new": true,
+    "detected_at": "2026-12-08 10:42",
+    "cfmYmd": "26.12.08",
+    "region": "서초구",
+    "rletTpNm": "매매",
+    "address": "서울시 서초구 서초동 (일반상가)",
+    "price": "매매32억",
+    "area": "상가685/267m², 2/12층, 남서향\n\n강남역분당선 도보 3분 상업과 주거가 공존하는 위치",
+    "floor": "-",
+    "feature": "상가685/267m², 2/12층, 남서향\n\n강남역분당선 도보 3분 상업과 주거가 공존하는 위치",
+    "url": "https://new.land.naver.com/offices?ms=2AIUVa,3ziU9i,16&a=SG:GM:DDDGG&e=RETAIL&articleNo=2666651271"
+  },
   "2666652181": {
     "atclNo": "2666652181",
     "is_new": true,
@@ -3302,6 +3330,48 @@
     "floor": "-",
     "feature": "건물186/738m², 6/B1층\n\n사진O. 직접소통. 이태원역 도보4분. 수익성과 입지 좋은 소형호텔",
     "url": "https://new.land.naver.com/offices?ms=2AKHK8,3zim4o,16&a=SG:GM:DDDGG&e=RETAIL&articleNo=2666652181"
+  },
+  "2666654836": {
+    "atclNo": "2666654836",
+    "is_new": true,
+    "detected_at": "2026-12-08 10:42",
+    "cfmYmd": "26.12.08",
+    "region": "서초구",
+    "rletTpNm": "매매",
+    "address": "서울시 서초구 서초동 (복합상가)",
+    "price": "매매25억 5,000",
+    "area": "상가218/89m², B1/6층, 동향",
+    "floor": "-",
+    "feature": "상가218/89m², B1/6층, 동향",
+    "url": "https://new.land.naver.com/offices?ms=2AIUVa,3ziU9i,16&a=SG:GM:DDDGG&e=RETAIL&articleNo=2666654836"
+  },
+  "2666655925": {
+    "atclNo": "2666655925",
+    "is_new": true,
+    "detected_at": "2026-12-08 10:42",
+    "cfmYmd": "26.12.08",
+    "region": "마포구",
+    "rletTpNm": "소유자",
+    "address": "서울시 마포구 동교동 (소유자빌딩)",
+    "price": "매매90억",
+    "area": "건물219/580m², 5/B1층\n\n사진o.직접소통. 홍대역 초역세권. 신축급. 경의선숲길. 사옥형",
+    "floor": "-",
+    "feature": "건물219/580m², 5/B1층\n\n사진o.직접소통. 홍대역 초역세권. 신축급. 경의선숲길. 사옥형",
+    "url": "https://new.land.naver.com/offices?ms=2ALDuM,3zfnT2,16&a=SG:GM:DDDGG&e=RETAIL&articleNo=2666655925"
+  },
+  "2666660870": {
+    "atclNo": "2666660870",
+    "is_new": true,
+    "detected_at": "2026-12-08 10:42",
+    "cfmYmd": "26.12.08",
+    "region": "송파구",
+    "rletTpNm": "매매",
+    "address": "서울시 송파구 석촌동 (상가건물)",
+    "price": "매매120억",
+    "area": "건물326/988m², 5/B1층",
+    "floor": "-",
+    "feature": "건물326/988m², 5/B1층",
+    "url": "https://new.land.naver.com/offices?ms=2AJstO,3zmYek,16&a=SG:GM:DDDGG&e=RETAIL&articleNo=2666660870"
   },
   "NL_2139741043": {
     "atclNo": "NL_2139741043",
