@@ -3023,6 +3023,20 @@
     "feature": "건물96/190m², 3/-층\n\n경리단길,스튜디오,사옥,수익형,리뉴얼,신축대지.",
     "url": "https://new.land.naver.com/offices?ms=2AKHK8,3zim4o,16&a=SG:GM:DDDGG&e=RETAIL&articleNo=2666599317"
   },
+  "2666610613": {
+    "atclNo": "2666610613",
+    "is_new": true,
+    "detected_at": "2026-12-08 10:12",
+    "cfmYmd": "26.12.08",
+    "region": "용산구",
+    "rletTpNm": "매매",
+    "address": "서울시 용산구 이태원동 (빌딩)",
+    "price": "매매75억",
+    "area": "건물506/254m², 2/B1층\n\n소유주직접 이태원 하얏트호텔인근 근생 단독주택 급매",
+    "floor": "-",
+    "feature": "건물506/254m², 2/B1층\n\n소유주직접 이태원 하얏트호텔인근 근생 단독주택 급매",
+    "url": "https://new.land.naver.com/offices?ms=2AKHK8,3zim4o,16&a=SG:GM:DDDGG&e=RETAIL&articleNo=2666610613"
+  },
   "2666613018": {
     "atclNo": "2666613018",
     "is_new": true,
@@ -3036,6 +3050,20 @@
     "floor": "-",
     "feature": "단독/다가구314/320m², 2/B2층, 남향",
     "url": "https://new.land.naver.com/offices?ms=2AIUVa,3ziU9i,16&a=SG:GM:DDDGG&e=RETAIL&articleNo=2666613018"
+  },
+  "2666617479": {
+    "atclNo": "2666617479",
+    "is_new": true,
+    "detected_at": "2026-12-08 10:12",
+    "cfmYmd": "26.12.08",
+    "region": "서초구",
+    "rletTpNm": "매매",
+    "address": "서울시 서초구 서초동 (빌딩)",
+    "price": "매매70억",
+    "area": "건물268/704m², 4/B1층\n\n실 입주 가능한 자가 사옥용 빌딩",
+    "floor": "-",
+    "feature": "건물268/704m², 4/B1층\n\n실 입주 가능한 자가 사옥용 빌딩",
+    "url": "https://new.land.naver.com/offices?ms=2AIUVa,3ziU9i,16&a=SG:GM:DDDGG&e=RETAIL&articleNo=2666617479"
   },
   "2666618047": {
     "atclNo": "2666618047",
@@ -3162,6 +3190,34 @@
     "floor": "-",
     "feature": "단독/다가구195/427m², 3/B1층, 남향\n\n귀한 단독주택.강남역 10분 거리.입주 가능",
     "url": "https://new.land.naver.com/offices?ms=2AJjTy,3zkfoA,16&a=SG:GM:DDDGG&e=RETAIL&articleNo=2666634757"
+  },
+  "2666637708": {
+    "atclNo": "2666637708",
+    "is_new": true,
+    "detected_at": "2026-12-08 10:12",
+    "cfmYmd": "26.12.08",
+    "region": "서초구",
+    "rletTpNm": "매매",
+    "address": "서울시 서초구 서초동 (빌딩)",
+    "price": "매매58억",
+    "area": "건물253/345m², 2/B1층\n\n사옥, 사무실, 사옥겸 주택, 갤러리등 활용도 좋은 올근생",
+    "floor": "-",
+    "feature": "건물253/345m², 2/B1층\n\n사옥, 사무실, 사옥겸 주택, 갤러리등 활용도 좋은 올근생",
+    "url": "https://new.land.naver.com/offices?ms=2AIUVa,3ziU9i,16&a=SG:GM:DDDGG&e=RETAIL&articleNo=2666637708"
+  },
+  "2666637832": {
+    "atclNo": "2666637832",
+    "is_new": true,
+    "detected_at": "2026-12-08 10:12",
+    "cfmYmd": "26.12.08",
+    "region": "서초구",
+    "rletTpNm": "매매",
+    "address": "서울시 서초구 서초동 (단독)",
+    "price": "매매58억",
+    "area": "단독/다가구253/345m², 2/B1층, 남동향\n\n주택, 사옥, 사무실, 사무실겸 주택, 갤러리등 활용도 좋은 올근생",
+    "floor": "-",
+    "feature": "단독/다가구253/345m², 2/B1층, 남동향\n\n주택, 사옥, 사무실, 사무실겸 주택, 갤러리등 활용도 좋은 올근생",
+    "url": "https://new.land.naver.com/offices?ms=2AIUVa,3ziU9i,16&a=SG:GM:DDDGG&e=RETAIL&articleNo=2666637832"
   },
   "NL_2139741043": {
     "atclNo": "NL_2139741043",
